@@ -1,0 +1,11 @@
+schema_version: 1
+name: heroes-outcome-review-pack
+description: Переносимый комплект для постановки задачи и проверки результата.
+detachable: true
+runtime: text-instructions
+deps:
+  external: []
+  workspace: []
+entrypoints:
+  - SKILL.md
+tests: []

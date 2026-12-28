@@ -1,0 +1,13 @@
+schema_version: 1
+name: frame-task-as-jtbd
+detachable: partial
+runtime: text-instructions
+deps:
+  external: []
+requires_skills:
+  - define-success-criteria
+  - 0-user-see-output-in-chat-to-review
+requires_credentials: []
+entrypoints:
+  - SKILL.md
+tests: []

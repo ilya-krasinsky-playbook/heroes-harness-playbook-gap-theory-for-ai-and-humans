@@ -1,0 +1,14 @@
+schema_version: 1
+name: 0-user-see-output-in-chat-to-review
+mode: active
+format: instructional
+portability: package-relative
+requires:
+  files:
+    - ../../../heroes_harness/user-see-output-in-chat-workflow-ssot.yaml
+  optional_skills:
+    - ../frame-task-as-jtbd/SKILL.md
+    - ../define-success-criteria/SKILL.md
+runtime: markdown-reader-and-human-or-ai
+network_required: false
+executable_validator_included: false

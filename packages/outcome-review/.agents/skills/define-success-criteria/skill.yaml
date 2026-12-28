@@ -1,0 +1,12 @@
+schema_version: 1
+name: define-success-criteria
+detachable: partial
+runtime: text-instructions
+deps:
+  external: []
+requires_skills:
+  - 0-user-see-output-in-chat-to-review
+requires_credentials: []
+entrypoints:
+  - SKILL.md
+tests: []
